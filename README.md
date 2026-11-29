@@ -23,7 +23,8 @@ We analyse 1,539 active, main-campus public and private nonprofit institutions w
 
 The reference K-means partition has a silhouette of 0.3252 and a Calinski–Harabasz index of 830.70. The Gap statistic favours one group, so the two profiles are descriptive rather than evidence of naturally separated populations. The analysis compares partitioning, hierarchical, density-based and kernel methods, alongside sensitivity checks. Associations are not causal estimates.
 
-![PCA projection of the reference profiles](figures/monochrome/pca.png)
+![PCA projection of the reference profiles](pca.png)
+![Selection of the number of clusters](selection.png)
 
 [Read the research report](Report.pdf).
 
