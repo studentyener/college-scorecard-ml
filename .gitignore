@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Data.zip
+data/
+documentation/
+results/
+figures/*
+!figures/monochrome/
+figures/monochrome/*
+!figures/monochrome/pca.png
+!figures/monochrome/selection.png
+local_verification.json
+check_local.py
+reference_results.zip
+Teamwork*.docx
