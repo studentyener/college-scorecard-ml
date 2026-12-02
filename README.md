@@ -2,7 +2,7 @@
 
 A comparative unsupervised learning study of educational inequality, institutional profiles and economic outcomes in the United States. Master 2 DS2E, University of Strasbourg, 2026–2027.
 
-**Authors:** Nicolas Aït Amrouche, Lozo Konan and Dogukan Yener.
+**Authors:** Nicolas Aït Amrouche and Dogukan Yener.
 
 ## Research question
 
